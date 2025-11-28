@@ -1,0 +1,8 @@
+npm i
+
+luego construye la aplicación:
+npm run build
+
+Luego inicia el servidor de producción: npm start
+
+Si estás en modo desarrollo, puedes usar: npm run dev

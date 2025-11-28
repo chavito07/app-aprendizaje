@@ -1,0 +1,11 @@
+{
+  "/_global-error/page": "app/_global-error/page.js",
+  "/_not-found/page": "app/_not-found/page.js",
+  "/admin/page": "app/admin/page.js",
+  "/assessment/page": "app/assessment/page.js",
+  "/knowledge-graph/page": "app/knowledge-graph/page.js",
+  "/learn/[topicId]/page": "app/learn/[topicId]/page.js",
+  "/learn/page": "app/learn/page.js",
+  "/page": "app/page.js",
+  "/progress/page": "app/progress/page.js"
+}
